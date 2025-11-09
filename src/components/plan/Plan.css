@@ -1,0 +1,101 @@
+.plan {
+  width: 100%;
+  display: flex;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  border-radius: 6px;
+  padding: 120px 0;
+  position: relative;
+  color: #FEFCF7;
+}
+
+/* Overlay */
+.plan::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.35);
+  border-radius: inherit;
+  pointer-events: none;
+}
+
+/* Ichki container */
+.plan .container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 20px;
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+}
+
+
+.content {
+  max-width: 500px;
+}
+
+/* Heading */
+.content h1 {
+  font-family: "Fraunces", serif;
+  font-weight: 900;
+  font-size: 72px;
+  line-height: 72px;
+  color: #FEFCF7;
+  letter-spacing: 1px;
+}
+
+/* Paragraph */
+.content p {
+   max-width: 450px;
+  font-family: "Barlow", sans-serif;
+  font-weight: 400;
+  margin-top: 32px;
+  font-size: 16px;
+  line-height: 26px;
+  max-width: 440px;
+  color: #FEFCF7;
+}
+
+/*RESPONSIVE*/
+
+/* Laptop */
+@media (max-width: 1024px) {
+  .content h1 { font-size: 48px; }
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .plan {
+    text-align: center;
+    justify-content: center;
+    padding: 90px 0;
+  }
+
+  .content h1 {
+    font-size: 36px;
+    line-height: 42px;
+  }
+
+  .content p {
+    max-width: 100%;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .plan {
+    padding: 70px 0;
+  }
+
+  .content h1 {
+    font-size: 28px;
+    line-height: 32px;
+  }
+
+  .content p {
+    font-size: 14px;
+    line-height: 22px;
+  }
+}

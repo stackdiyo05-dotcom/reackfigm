@@ -1,0 +1,113 @@
+
+
+/* HEADER */
+header {
+  padding: 18px 0;
+}
+
+.container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo */
+.logo {
+  width: 230px;
+}
+
+/* NAV DESKTOP */
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 35px;
+}
+
+.nav-list a {
+  text-decoration: none;
+  color: #83888F;
+  font-weight: 700;
+  transition: 0.3s;
+  font-size: 12px;
+}
+
+.nav-list a:hover {
+  color: #333D4B;
+}
+
+/* BURGER - HIDDEN DESKTOP */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.hamburger span {
+  width: 28px;
+  height: 3px;
+  background: #333D4B;
+  transition: 0.3s;
+}
+
+/* ================= 1024px ================ */
+@media (max-width: 1024px) {
+  .nav-list {
+    gap: 20px;
+  }
+}
+
+/* ================= 768px (Tablet) ================= */
+@media (max-width: 768px) {
+  .nav-list {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    height: 100vh;
+    width: 60%;
+    flex-direction: column;
+    padding-top: 100px;
+    background: #fff;
+    gap: 25px;
+    padding-left: 30px;
+    transition: 0.4s ease;
+    box-shadow: -4px 0 12px rgba(0,0,0,0.15);
+    z-index: 999;
+  }
+
+  .nav-list.show {
+    right: 0;
+  }
+
+  .hamburger {
+    display: flex;
+    z-index: 1000;
+  }
+}
+
+/* ================= 480px (Phone) ================= */
+@media (max-width: 480px) {
+  .logo {
+    width: 150px;
+  }
+
+  .nav-list {
+    width: 75%;
+  }
+}
+
+/* BURGER ANIMATION */
+.hamburger.active span:nth-child(1) {
+  transform: translateY(8px) rotate(45deg);
+}
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+.hamburger.active span:nth-child(3) {
+  transform: translateY(-8px) rotate(-45deg);
+}

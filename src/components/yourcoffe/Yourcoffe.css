@@ -1,0 +1,263 @@
+html, body {
+  overflow-x: hidden;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/*  CONTAINER */
+.your-coffee > .container {
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  gap: 60px;
+  padding: 50px 20px;
+  max-width: 1200px;
+  margin: 50px auto 0;
+  align-items: flex-start; 
+}
+
+.coffee-steps ol {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.coffee-steps li {
+  font-family: "Fraunces", serif;
+  font-weight: 900;
+  font-size: 24px;
+  color: #83888f;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.coffee-steps li span {
+  color: #0e8784;
+}
+
+.coffee-steps li.active,
+.coffee-steps li:hover {
+  color: #333d4b;
+}
+
+/*  Coffee Cards (RIGHT SIDE)  */
+.coffee-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-top: 25px;
+  margin-bottom: 50px;
+}
+
+.coffee-card {
+  flex: 1;
+  min-width: calc(33.33% - 1.5rem);
+  background-color: #f4f1eb;
+  border-radius: 10px;
+  padding: 30px 20px 60px;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+   margin-bottom: 90px;
+}
+.coffee-title{
+  font-family: "Fraunces", serif;
+  font-weight: 900;
+  font-size: 40px;
+  line-height: 48px;
+  color: #83888F;
+
+}
+
+.coffee-card__title {
+  font-family: "Fraunces", serif;
+  font-size: 24px;
+  font-weight: 900;
+  color: #333D4B;
+  line-height: 32px;
+  margin-bottom: 16px;
+}
+
+.coffee-card__desc {
+  font-family: "Barlow", sans-serif;
+  font-weight: 400px;
+  color: #333D4B;
+  font-size: 16px;
+  line-height: 26px;
+}
+
+.coffee-card:hover {
+  transform: translateY(-3px);
+  border-color: #0e8784;
+}
+
+.coffee-card.active {
+  background-color: #0e8784;
+  color: #fff;
+  border-color: #0e8784;
+}
+
+.coffee-card.active .coffee-card__title,
+.coffee-card.active .coffee-card__desc {
+  color: #fff;
+}
+
+/* BUTTON  */
+.create-btn {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 20px;
+  
+}
+
+.create-btn button {
+  font-family: "Barlow", sans-serif;
+  padding: 15px 35px;
+  background-color: #0e8784;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  color: #FEFCF7;
+  font-size: 18px;
+  letter-spacing: 1px;
+  font-weight: 900;
+}
+
+/*  RESPONSIVE FIXES */
+
+/* 1235px → Steps goes above, cards full width */
+@media (max-width: 1235px) {
+  .your-coffee > .container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  
+  .coffee-cards {
+    flex-wrap: wrap;
+  }
+
+  .coffee-card {
+    min-width: calc(50% - 1.5rem);
+  }
+}
+
+/* 770px → 1 column layout, no scroll guaranteed */
+@media (max-width: 770px) {
+  .coffee-cards {
+    flex-direction: column;
+  }
+
+  .coffee-card {
+    min-width: 100%;
+  }
+
+  .your-coffee > .container {
+    padding: 30px 15px;
+  }
+}
+/* MODAL OVERLAY*/
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  backdrop-filter: blur(4px);
+  z-index: 1000;
+  animation: fadeIn .3s ease;
+}
+
+/* MODAL BOX (position: relative so X is INSIDE)  */
+.modal {
+  position: relative; 
+  background: #fff;
+  width: 500px;
+  max-width: 90%;
+  padding: 35px 30px;
+  border-radius: 12px;
+  text-align: center;
+  animation: slideUp .35s ease;
+}
+
+/* Modal Title */
+.modal h3 {
+  font-family: "Fraunces", serif;
+  font-weight: 900;
+  font-size: 24px;
+  margin-bottom: 15px;
+  color: #333d4b;
+}
+
+/* Modal Text */
+.modal p {
+  color: #333d4b;
+  font-size: 18px;
+  line-height: 30px;
+}
+
+.modal p span {
+  color: #0e8784;
+  font-weight: 700;
+}
+
+/* Close Button (X) - now INSIDE the modal */
+.modal-close {
+  position: absolute;
+  right: 18px;   
+  top: 14px;     
+  background: none;
+  border: none;
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+  color: #333d4b;
+  padding: 6px;
+  border-radius: 6px;
+  transition: color .18s ease, background-color .18s ease;
+}
+
+ 
+.modal-close:hover,
+.modal-close:focus {
+  color: #0e8784;
+  background-color: rgba(14,135,132,0.08);
+  outline: none;
+}
+
+/* Checkout Button */
+.checkout-btn {
+  margin-top: 30px;
+  padding: 15px 35px;
+  background-color: #0e8784;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  color: #fff;
+  font-weight: 900;
+  font-size: 16px;
+  transition: .3s;
+}
+
+.checkout-btn:hover {
+  background-color: #0a6361;
+}
+
+/*  ANIMATIONS */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(30px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}

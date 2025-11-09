@@ -1,0 +1,73 @@
+/* ====== ABOUT US SECTION ====== */
+.about_us > .container {
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  padding: 140px 80px 120px 85px;
+  border-radius: 5px;
+  color: #fff;
+  margin-top: 30px;
+  max-width: 1440px;
+  margin-left: auto;
+  margin-right: auto;
+  box-sizing: border-box;
+  display: block;
+}
+
+.about_us h1 {
+  font-family: "Fraunces", serif; 
+  letter-spacing: 1px;
+  font-size: 40px;
+  line-height: 48px;
+  font-weight: 900;
+  color: #FEFCF7;
+}
+
+.about_us p {
+  font-family: "Barlow", sans-serif;
+  max-width: 400px;
+  font-size: 16px;
+  line-height: 26px;
+  margin-top: 24px;
+  color: #FEFCF7;
+  font-weight: 400;
+}
+
+/* Responsive */
+
+/* Tablets */
+@media (max-width: 1024px) {
+  .about_us > .container {
+    padding: 120px 60px 100px 60px;
+  }
+}
+
+/* Small tablets / large phones */
+@media (max-width: 768px) {
+  .about_us > .container {
+    padding: 100px 40px 80px 40px;
+    text-align: center;
+  }
+
+  .about_us p {
+    max-width: 90%;
+    margin: 24px auto 0 auto;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .about_us > .container {
+    padding: 80px 20px 60px 20px;
+  }
+
+ .about_us h1 {
+    font-size: 28px;
+    line-height: 36px;
+  }
+
+  .about_us p {
+    font-size: 14px;
+    line-height: 22px;
+  }
+}

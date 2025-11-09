@@ -1,0 +1,183 @@
+/* ----- How Section ----- */
+.how-it-works > .container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 60px 20px 80px;
+  position: relative;
+  display: block;
+}
+
+/* Section title */
+.how-it-works h2 {
+  font-family: "Fraunces", serif;
+  font-size: 32px;
+  font-weight: 900;
+  color: #83888F;
+  margin-bottom: 60px;
+  text-align: left;
+}
+
+/* Steps wrapper */
+.steps {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  position: relative;
+  flex-wrap: wrap;
+  gap: 40px;
+  padding: 0 10px;
+}
+
+/* Progress line */
+.progress-line {
+  position: absolute;
+  top: 15px;
+  left: 40px;
+  right: 300px;
+  height: 4px;
+  background-color: #fdd6ba;
+  z-index: 1;
+  border-radius: 2px;
+}
+
+/* Step */
+.step {
+  position: relative;
+  max-width: 300px;
+  text-align: left;
+  z-index: 2;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect removed from card to allow only circle hover */
+.step.active {
+  transform: translateY(-10px);
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.1);
+}
+
+/* Circle */
+.circle {
+  width: 30px;
+  height: 30px;
+  border: 2px solid #0e8784;
+  border-radius: 50%;
+  background-color: #fefcf7;
+  margin-bottom: 20px;
+  position: relative;
+  z-index: 3; /* line ustida turadi */
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Circle hover & active effect */
+.circle:hover {
+  transform: scale(1.2);
+  background-color: #0e8784;
+  border-color: #66d2cf;
+}
+
+.step.active .circle {
+  background-color: #0e8784;
+  border-color: #66d2cf;
+  transform: scale(1.2);
+}
+
+/* Step number */
+.step-number {
+  font-family: "Fraunces", serif;
+  font-size: 72px;
+  font-weight: 900;
+  color: #FDD6BA;
+  margin-bottom: 15px;
+}
+
+/* Step title */
+.step h3 {
+  max-width: 250px;
+  font-family: "Fraunces", serif;
+  font-size: 32px;
+  font-weight: 900;
+  line-height: 36px;
+  color: #333D4B !important;
+  margin-bottom: 42px;
+}
+
+/* Step description */
+.step p {
+  font-family: "Barlow", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 26px;
+  color: #333D4B !important;
+}
+
+/* Button */
+.btn {
+   font-family: "Fraunces", serif;
+   font-size: 18px;
+  display: inline-block;
+  background-color: #0e8784;
+  color: #fff;
+  padding: 15px 40px;
+  border-radius: 6px;
+  font-weight: 900;
+  margin-top: 64px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #66d2cf;
+  transform: translateY(-3px);
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Responsive */
+
+/* Tablets */
+@media (max-width: 1024px) {
+  
+  .steps {
+    gap: 30px;
+    padding: 0 20px;
+    justify-content: flex-start;
+  }
+  .progress-line {
+    left: 40px;
+    right: 40px;
+  }
+}
+
+/* Small tablets / large phones */
+@media (max-width: 768px) {
+  .steps {
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+  }
+  .progress-line {
+    display: none; /* mobilda progress line yashiriladi */
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .how-it-works h2 {
+    font-size: 28px;
+  }
+  .step-number {
+    font-size: 48px;
+  }
+  .step h3 {
+    font-size: 20px;
+  }
+  .step p {
+    font-size: 14px;
+  }
+  .btn {
+    padding: 12px 30px;
+    font-size: 14px;
+  }
+  
+}

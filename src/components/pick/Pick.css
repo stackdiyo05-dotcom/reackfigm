@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap');
+
+/* SECTION WRAPPER */
+.pick {
+  margin-top: 150px;
+  background: #333D4B;
+  padding: 100px;
+  border-radius: 12px;
+  color: #FEFCF7;
+}
+
+/* STEPS FLEX */
+.pick .steps-wrapper {
+  display: flex;
+  justify-content: space-between;
+  gap: 120px;
+  position: relative;
+  padding: 0 20px;
+}
+
+/* PROGRESS LINE */
+.pick .steps-wrapper .progress-line {
+  position: absolute;
+  top: 18px;
+  left: 40px;
+  right: 280px;
+  height: 2px;
+  background: #FDD6BA;
+  z-index: 1;
+}
+
+/* STEP ITEM */
+.pick .steps-wrapper .step {
+  width: 280px;
+  position: relative;
+  z-index: 2;
+}
+
+/* CIRCLE */
+.pick .steps-wrapper .step .circle {
+  width: 30px;
+  height: 30px;
+  background: #FEFCF7;
+  border: 2px solid #0E8784;
+  border-radius: 50%;
+  margin-bottom: 32px;
+}
+
+/* NUMBER */
+.pick .steps-wrapper .step .step-number {
+  font-family: "Fraunces", serif;
+  font-size: 72px;
+  font-weight: 900;
+  color: #FDD6BA;
+  display: block;
+  margin-bottom: 14px;
+}
+
+/* TITLE */
+.pick .steps-wrapper .step h3 {
+  width: 250px;
+  font-family: "Fraunces", serif;
+  font-size: 32px;
+  color: #FEFCF7 !important;
+  line-height: 36px;
+  font-weight: 900;
+  margin-top: 38px;
+}
+
+/* PARAGRAPH */
+.pick .steps-wrapper .step p {
+  font-family: "Barlow", sans-serif;
+  font-weight: 400;
+  color: #FEFCF7 !important;
+  line-height: 26px;
+}
+
+/* ======== RESPONSIVE ======== */
+@media (max-width: 1024px) {
+  .pick .steps-wrapper {
+    gap: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .pick .steps-wrapper {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .pick .steps-wrapper .progress-line {
+    display: none;
+  }
+
+  .pick .steps-wrapper .step .circle {
+    margin: 0 auto 20px;
+  }
+
+  .pick .steps-wrapper .step {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .pick .steps-wrapper .step .step-number {
+    font-size: 42px;
+  }
+  .pick .steps-wrapper .step h3 {
+    font-size: 22px;
+  }
+  .pick .steps-wrapper .step p {
+    font-size: 14px;
+  }
+}
